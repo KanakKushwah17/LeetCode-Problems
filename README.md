@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [2716-minimize-string-length](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2716-minimize-string-length) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [2716-minimize-string-length](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2716-minimize-string-length) |
 ## Bit Manipulation
 |  |
 | ------- |
