@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0709-to-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/1108-defanging-an-ip-address) |
+| [1446-consecutive-characters](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/1446-consecutive-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
