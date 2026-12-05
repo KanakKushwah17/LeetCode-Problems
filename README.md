@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/1051-height-checker) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Array
@@ -26,12 +27,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0260-single-number-iii) |
 | [0414-third-maximum-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
 | [0896-monotonic-array](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0896-monotonic-array) |
 | [1051-height-checker](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/1051-height-checker) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Hash Table
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2716-minimize-string-length](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2716-minimize-string-length) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -49,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0260-single-number-iii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0260-single-number-iii) |
+| [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
 |  |
 | ------- |
