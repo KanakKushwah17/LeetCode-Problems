@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0260-single-number-iii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0260-single-number-iii) |
+| [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2716-minimize-string-length](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2716-minimize-string-length) |
@@ -82,4 +85,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0176-second-highest-salary](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0182-duplicate-emails) |
+## Two Pointers
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
