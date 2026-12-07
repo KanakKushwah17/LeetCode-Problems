@@ -4,6 +4,6 @@ class Solution:
         for i in nums1:
             for j in nums2:
                 if i==j:
-                    if i not in store:
-                        store.append(i)
-        return store
+                    store.append(i)
+
+        return list(set(store))
