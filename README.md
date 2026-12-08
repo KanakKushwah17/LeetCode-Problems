@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0367-valid-perfect-square](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3099-harshad-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/3099-harshad-number) |
@@ -93,4 +94,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
