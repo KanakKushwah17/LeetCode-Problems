@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0229-majority-element-ii) |
 | [0260-single-number-iii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0414-third-maximum-number) |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0645-set-mismatch) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
@@ -81,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0229-majority-element-ii) |
 | [1051-height-checker](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
@@ -104,4 +108,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/KanakKushwah17/LeetCode-Problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
